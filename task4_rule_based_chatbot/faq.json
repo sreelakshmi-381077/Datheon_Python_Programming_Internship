@@ -1,0 +1,50 @@
+{
+  "business_hours": {
+    "keywords": [
+      "hours",
+      "open",
+      "closing",
+      "time",
+      "working hours"
+    ],
+    "response": "Our business hours are Monday to Saturday, 9:00 AM to 6:00 PM. We are closed on Sundays."
+  },
+  "products": {
+    "keywords": [
+      "product",
+      "products",
+      "catalog",
+      "items",
+      "available"
+    ],
+    "response": "We offer a range of products. Please share the product name or category so our team can assist you."
+  },
+  "delivery": {
+    "keywords": [
+      "delivery",
+      "shipping",
+      "deliver",
+      "order status"
+    ],
+    "response": "Standard delivery usually takes 3\u20135 business days. Delivery time may vary by location."
+  },
+  "returns": {
+    "keywords": [
+      "return",
+      "refund",
+      "exchange",
+      "replace"
+    ],
+    "response": "Unused items can be requested for return within 7 days of delivery, subject to the store's return policy."
+  },
+  "payment": {
+    "keywords": [
+      "payment",
+      "pay",
+      "cash",
+      "card",
+      "upi"
+    ],
+    "response": "Available payment methods may include UPI, cards, and cash on delivery where supported."
+  }
+}
